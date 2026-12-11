@@ -18,6 +18,8 @@ public class ProductSearchTest {
 	@Test
 	public void validSearch() throws IOException
 	{
+		String b=System.getProperty("browser");
+		System.out.println(b);
 		String env=System.getProperty("env","qa");
 		FileInputStream fis = new FileInputStream("./src/test/resources/"+env+".properties");
 		Properties p=new Properties();
